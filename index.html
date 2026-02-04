@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Selector de Color RGB</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS propio -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-light">
+
+<div class="container mt-5">
+    <h2 class="text-center mb-4">🎨 Selector de Color RGB</h2>
+
+    <div class="row">
+        <!-- Controles -->
+        <div class="col-md-6">
+            <div class="mb-3">
+                <label class="form-label">Rojo (R)</label>
+                <input type="range" class="form-range" min="0" max="255" id="red">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Verde (G)</label>
+                <input type="range" class="form-range" min="0" max="255" id="green">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Azul (B)</label>
+                <input type="range" class="form-range" min="0" max="255" id="blue">
+            </div>
+        </div>
+
+        <!-- Visualización -->
+        <div class="col-md-6 text-center">
+            <div id="colorBox" class="color-box mb-3">
+                <br><br><br>
+            </div>
+            <p><strong>RGB:</strong> <span id="rgbValue"></span></p>
+            <p><strong>HEX:</strong> <span id="hexValue"></span></p>
+        </div>
+    </div>
+</div>
+
+<!-- JS propio -->
+<script src="script.js"></script>
+</body>
+</html>
